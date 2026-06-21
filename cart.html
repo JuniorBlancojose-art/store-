@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carrito - TiendaPro</title>
+  <meta name="description" content="Carrito de compras con actualización dinámica de cantidades y cálculo de costos" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page-cart">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">TiendaPro</a>
+      <nav class="nav-menu" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="products.html">Productos</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contacto</a>
+      </nav>
+      <div class="header-actions">
+        <button id="themeToggle" class="icon-btn" aria-label="Cambiar tema">🌙</button>
+        <a href="cart.html" class="icon-btn" aria-label="Ver carrito">🛒<span id="cartCount">0</span></a>
+        <a href="login.html" class="button button-secondary">Ingresar</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Carrito</span>
+          <h1>Resumen de tu compra</h1>
+        </div>
+        <div class="cart-layout">
+          <div class="cart-items" id="cartItems"></div>
+          <aside class="cart-summary">
+            <div class="summary-card">
+              <h2>Resumen</h2>
+              <div class="summary-row">
+                <span>Subtotal</span>
+                <span id="subTotal">RD$0</span>
+              </div>
+              <div class="summary-row">
+                <span>Impuestos</span>
+                <span id="taxAmount">RD$0</span>
+              </div>
+              <div class="summary-row">
+                <span>Envío</span>
+                <span id="shippingAmount">RD$0</span>
+              </div>
+              <div class="summary-row total-row">
+                <strong>Total</strong>
+                <strong id="grandTotal">RD$0</strong>
+              </div>
+              <div class="coupon-group">
+                <input id="couponCode" type="text" placeholder="Código de descuento" />
+                <button id="applyCoupon" class="button button-secondary">Aplicar</button>
+              </div>
+              <select id="shippingZone" aria-label="Seleccionar zona de envío">
+                <option value="0">Seleccionar zona de envío</option>
+                <option value="150">Zona 1 - Nacional (RD$150)</option>
+                <option value="250">Zona 2 - Regional (RD$250)</option>
+                <option value="400">Zona 3 - Internacional (RD$400)</option>
+              </select>
+              <a href="checkout.html" class="button">Continuar al pago</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>TiendaPro</h3>
+        <p>Soluciones e-commerce para crecer en línea con seguridad y rendimiento.</p>
+      </div>
+      <div>
+        <h4>Enlaces</h4>
+        <nav class="footer-nav">
+          <a href="index.html">Inicio</a>
+          <a href="products.html">Productos</a>
+          <a href="faq.html">FAQ</a>
+          <a href="login.html">Ingresar</a>
+        </nav>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <p>ventas@tiendapro.com</p>
+        <p>+1 809 555 0123</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 TiendaPro. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>

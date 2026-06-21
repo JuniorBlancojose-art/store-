@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout - TiendaPro</title>
+  <meta name="description" content="Página de checkout con formulario de pago y envío" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page-checkout">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">TiendaPro</a>
+      <nav class="nav-menu" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="products.html">Productos</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contacto</a>
+      </nav>
+      <div class="header-actions">
+        <button id="themeToggle" class="icon-btn" aria-label="Cambiar tema">🌙</button>
+        <a href="cart.html" class="icon-btn" aria-label="Ver carrito">🛒<span id="cartCount">0</span></a>
+        <a href="login.html" class="button button-secondary">Ingresar</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container checkout-layout">
+        <div>
+          <div class="section-heading">
+            <span class="eyebrow">Pago</span>
+            <h1>Complete su orden</h1>
+          </div>
+          <form id="checkoutForm" class="checkout-form">
+            <fieldset>
+              <legend>Datos del cliente</legend>
+              <div class="form-grid">
+                <label>
+                  Nombre completo
+                  <input type="text" id="customerName" required placeholder="Juan Pérez" />
+                </label>
+                <label>
+                  Correo electrónico
+                  <input type="email" id="customerEmail" required placeholder="correo@ejemplo.com" />
+                </label>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>Dirección de envío</legend>
+              <div class="form-grid">
+                <label>
+                  Dirección
+                  <input type="text" id="shippingAddress" required placeholder="Av. República de Colombia 123" />
+                </label>
+                <label>
+                  Ciudad
+                  <input type="text" id="shippingCity" required placeholder="Santo Domingo" />
+                </label>
+                <label>
+                  Código postal
+                  <input type="text" id="shippingZip" required placeholder="10101" />
+                </label>
+              </div>
+            </fieldset>
+            <fieldset>
+              <legend>Pago</legend>
+              <div class="form-grid">
+                <label>
+                  Método de pago
+                  <select id="paymentMethod" required>
+                    <option value="credit">Tarjeta de crédito/débito</option>
+                    <option value="paypal">PayPal</option>
+                    <option value="bank">Transferencia bancaria</option>
+                    <option value="cod">Pago contra entrega</option>
+                  </select>
+                </label>
+                <label>
+                  Número de tarjeta
+                  <input type="text" id="cardNumber" placeholder="0000 0000 0000 0000" />
+                </label>
+                <label>
+                  Fecha expiración
+                  <input type="text" id="cardExpiry" placeholder="MM/AA" />
+                </label>
+                <label>
+                  CVV
+                  <input type="text" id="cardCvc" placeholder="123" />
+                </label>
+              </div>
+            </fieldset>
+            <button type="submit" class="button">Confirmar pedido</button>
+          </form>
+        </div>
+        <aside class="order-summary sidebar-card">
+          <h2>Resumen del pedido</h2>
+          <div id="checkoutSummary"></div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>TiendaPro</h3>
+        <p>Soluciones e-commerce para crecer en línea con seguridad y rendimiento.</p>
+      </div>
+      <div>
+        <h4>Enlaces</h4>
+        <nav class="footer-nav">
+          <a href="index.html">Inicio</a>
+          <a href="products.html">Productos</a>
+          <a href="faq.html">FAQ</a>
+          <a href="login.html">Ingresar</a>
+        </nav>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <p>ventas@tiendapro.com</p>
+        <p>+1 809 555 0123</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 TiendaPro. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Productos - TiendaPro</title>
+  <meta name="description" content="Catálogo de productos con filtros y búsqueda para la tienda online" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page-products">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">TiendaPro</a>
+      <nav class="nav-menu" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="products.html">Productos</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contacto</a>
+      </nav>
+      <div class="header-actions">
+        <button id="themeToggle" class="icon-btn" aria-label="Cambiar tema">🌙</button>
+        <a href="cart.html" class="icon-btn" aria-label="Ver carrito">🛒<span id="cartCount">0</span></a>
+        <a href="login.html" class="button button-secondary">Ingresar</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section catalog-header">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">Catálogo</span>
+          <h1>Explora productos por categoría, precio y novedades</h1>
+        </div>
+        <div class="product-filters">
+          <input id="searchInput" type="search" placeholder="Buscar productos..." aria-label="Buscar productos" />
+          <select id="categoryFilter" aria-label="Filtrar por categoría">
+            <option value="all">Todas las categorías</option>
+          </select>
+          <select id="sortFilter" aria-label="Ordenar productos">
+            <option value="default">Orden predeterminado</option>
+            <option value="priceAsc">Precio: menor a mayor</option>
+            <option value="priceDesc">Precio: mayor a menor</option>
+            <option value="bestSelling">Más vendidos</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div id="productGrid" class="product-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>TiendaPro</h3>
+        <p>Soluciones e-commerce para crecer en línea con seguridad y rendimiento.</p>
+      </div>
+      <div>
+        <h4>Enlaces</h4>
+        <nav class="footer-nav">
+          <a href="index.html">Inicio</a>
+          <a href="products.html">Productos</a>
+          <a href="faq.html">FAQ</a>
+          <a href="login.html">Ingresar</a>
+        </nav>
+      </div>
+      <div>
+        <h4>Contacto</h4>
+        <p>ventas@tiendapro.com</p>
+        <p>+1 809 555 0123</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 TiendaPro. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>

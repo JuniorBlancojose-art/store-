@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EQUIPAMAX - Tienda Profesional de Suministros</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-p3b6FpeUbDpT+frBlWbtCF/9zGPjAd+og7r31YzzGfHJxN4v8ze9d1ce7rV6rgo9nDc9U1uCgX0BkIH7L7PD7w==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body class="light-theme">
+
+<!-- ===== HEADER ===== -->
+<header class="site-header">
+  <div class="container header-inner">
+
+    <!-- LOGO IZQUIERDA -->
+    <a href="index.html" class="brand">
+      <img src="logo.png" alt="EQUIPAMAX" class="logo-img" />
+    </a>
+
+    <!-- BUSCADOR CENTRAL -->
+    <div class="search-box">
+      <input
+        type="text"
+        placeholder="Buscar productos, categorías, códigos..."
+        id="searchInput"
+      />
+      <span class="search-icon"><i class="fas fa-search"></i></span>
+    </div>
+
+    <!-- ACCIONES DERECHA -->
+    <div class="header-actions">
+      <button type="button" id="themeToggle" class="header-btn header-action-button" aria-label="Cambiar tema">
+        <i class="fas fa-moon"></i>
+      </button>
+
+      <a href="cart.html" class="header-btn header-action-button" aria-label="Ver carrito">
+        <i class="fas fa-shopping-cart"></i>
+        <span id="cartCount" class="cart-count">0</span>
+      </a>
+
+      <a href="login.html" id="loginLink" class="btn btn-gold btn-premium btn-login">
+        <i class="fas fa-user"></i>
+        <span>Iniciar Sesión</span>
+      </a>
+    </div>
+
+  </div>
+</header>
+
+<!-- ===== NAVBAR ===== -->
+<nav class="navbar">
+  <div class="container navbar-menu">
+    <a href="index.html">Inicio</a>
+    <a href="products.html">Productos</a>
+    <a href="categories.html">Categorías</a>
+    <a href="ofertas.html">Ofertas</a>
+    <a href="cotizaciones.html">Cotizaciones</a>
+    <a href="nosotros.html">Nosotros</a>
+    <a href="contact.html">Contacto</a>
+  </div>
+</nav>
+
+<main>
+
+  <!-- ===== HERO PREMIUM ===== -->
+  <section class="hero">
+    <div class="container hero-content">
+      <div class="hero-copy">
+        <p class="hero-label">EQUIPAMAX DOMINICANA SRL</p>
+        <h1 class="hero-title">TODO EN SUMINISTROS, AL MÁXIMO NIVEL</h1>
+        <p class="hero-description">
+          Tu plataforma profesional para compras B2B y B2C con atención corporativa y entrega rápida.
+        </p>
+
+        <div class="hero-actions">
+          <a href="products.html" class="btn btn-primary btn-lg">Ver Productos</a>
+          <a href="cotizaciones.html" class="btn btn-outline btn-lg">Solicitar Cotización</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-logo-shell">
+          <img src="logo.png" alt="EQUIPAMAX" class="hero-logo-premium" />
+        </div>
+        <div class="hero-logo-glow"></div>
+      </div>
+    </div>
+
+    <!-- BOTÓN WHATSAPP FLOTANTE -->
+    <a href="https://wa.me/18095550123" target="_blank" class="whatsapp-btn" title="Contactar por WhatsApp">
+      <i class="fab fa-whatsapp"></i>
+    </a>
+  </section>
+
+  <!-- ===== CARACTERÍSTICAS ===== -->
+  <section class="section features-section">
+    <div class="container">
+      <div class="section-heading">
+        <h2>Por qué elegir EQUIPAMAX</h2>
+        <p>Soluciones corporativas en suministros con servicio premium y stock confiable.</p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-card">
+          <div class="feature-icon"><i class="fas fa-boxes"></i></div>
+          <h3>Catálogo Extenso</h3>
+          <p>Productos actualizados con inventario real y fichas técnicas completas.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon"><i class="fas fa-tag"></i></div>
+          <h3>Precios Corporativos</h3>
+          <p>Ofertas especiales B2B y descuentos por volumen en compras grandes.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon"><i class="fas fa-shipping-fast"></i></div>
+          <h3>Entrega Rápida</h3>
+          <p>Logística optimizada para envíos en todo el territorio dominicano.</p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon"><i class="fas fa-headset"></i></div>
+          <h3>Soporte Premium</h3>
+          <p>Atención personalizada 24/7 para empresas y profesionales.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PRODUCTOS DESTACADOS ===== -->
+  <section class="section products-section">
+    <div class="container">
+      <div class="section-heading section-heading-center">
+        <h2>Productos Destacados</h2>
+        <p>Las mejores referencias disponibles ahora mismo.</p>
+        <a href="products.html" class="btn-link">Ver todos los productos</a>
+      </div>
+
+      <div id="featuredProducts" class="products-grid">
+        <div class="loading-skeleton">
+          <div class="skeleton-card"></div>
+          <div class="skeleton-card"></div>
+          <div class="skeleton-card"></div>
+          <div class="skeleton-card"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROMOCIÓN ===== -->
+  <section class="promo-section">
+    <div class="container promo-card">
+      <div>
+        <h3>Promoción especial para empresas</h3>
+        <p>Descuentos exclusivos y cotizaciones con prioridad.</p>
+      </div>
+      <a href="cotizaciones.html" class="btn btn-white">Solicitar Cotización</a>
+    </div>
+  </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>EQUIPAMAX</h4>
+        <p>Dominicana SRL</p>
+        <p class="footer-text">Tu aliado estratégico en suministros profesionales.</p>
+      </div>
+
+      <div>
+        <h4>Enlaces</h4>
+        <nav class="footer-nav">
+          <a href="products.html">Productos</a>
+          <a href="categories.html">Categorías</a>
+          <a href="ofertas.html">Ofertas</a>
+          <a href="cotizaciones.html">Cotizaciones</a>
+        </nav>
+      </div>
+
+      <div>
+        <h4>Contacto</h4>
+        <p>ventas@equipamax.com</p>
+        <p>+1 809 000 0000</p>
+        <p>Santo Domingo, RD</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 EQUIPAMAX Dominicana SRL. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script type="module" src="src/js/main.js"></script>
+</body>
+</html>
